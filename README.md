@@ -118,7 +118,7 @@ GET https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={A
 
 **Abhinav Gupta**
 - GitHub: [@abhinavgupta30](https://github.com/abhinavgupta30)
-- LinkedIn: [linkedin.com/in/abhinavgupta30](https://linkedin.com/in/abhinavgupta30)
+- LinkedIn: https://www.linkedin.com/in/abhinav-gupta-382355376/
 
 ---
 
